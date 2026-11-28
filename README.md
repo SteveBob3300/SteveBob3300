@@ -1,9 +1,8 @@
-<img alt="stevebob3300" src="assets/hero.svg" width="860">
-
-<img alt="About" src="assets/about.svg" width="860">
-
-<img alt="Profile signal" src="assets/stats.svg" width="860">
-
-<img alt="Contribution activity" src="assets/heatmap.svg" width="860">
-
-<img alt="Next build" src="assets/next.svg" width="860">
+const stevebob3300: Developer = {
+  name:      "stevebob3300",
+  role:      "Product-minded developer",
+  location:  "Building from the open web",
+  currently: "building in public",
+  stack:     ["JavaScript"],
+  mantra:    "Make useful things, then make them delightful 🚀",
+};
